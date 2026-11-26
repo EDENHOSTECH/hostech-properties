@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOSTECH Real Estate</title>
+    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <!-- <link rel="stylesheet" href="css/all.min.css"> -->
+    <link rel="stylesheet" href="css/sweetalert.min.css">
+    <link rel="stylesheet" href="css/sweetalert2.min.css">
+</head>
+<body>
+
+
+    <header class="page-header">
+        <a href="index.html">
+            <img src="images/favicon.svg" alt="" class="logo">
+        </a>
+
+        <button id="navigationButton" aria-label="Open navigation menu" aria-controls="navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+       <nav class="navbar" id="navigation">
+            <a href="index.html" class="navlink">Home</a>
+            <a href="create.html" class="navlink">Create Listing</a>
+            <a href="search.html" class="navlink">Search</a>
+            <a href="result.html" class="navlink">Listings</a>
+            <div class="register">
+                <a href="login.html" class="navlink"><i class="fas fa-user"></i> Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search">
+            <div class="search-content">
+                <h2>Search Properties</h2>
+                <p>Find the perfect property using the filters below</p>
+                <form action="#" id="propertyForm">
+                    <div class="item">
+                        <label for="locationInput">Location</label>
+                        <div class="icon">
+                            <i class="fa fa-user"></i>
+                            <input type="text" name="location" id="locationInput" placeholder="Enter Location">
+                        </div>
+                    </div>
+                     <div class="item">
+                        <label for="typeInput">Property Type</label>
+                        <div class="icon">
+                            <i class="fa fa-users"></i>
+                            <select name="type" id="typeInput">
+                                <option value="">Select type</option>
+                                <option value="Apartment">Apartment</option>
+                                <option value="Duplex">Duplex</option>
+                                <option value="Bungalow">Bungalow</option>
+                            </select>
+                        </div>
+                    </div>
+                     <div class="item">
+                        <label for="priceInput">Price</label>
+                        <div class="icon">
+                            <i class="fa fa-envelope"></i>
+                            <input type="number" id="priceInput" name="price" placeholder="Price">
+                        </div>
+                    </div>
+                    <button class="button" name="searchProperty" id="searchButton">Search Property</button>
+                </form>
+            </div>
+        </section>
+
+       
+    </main>
+    
+
+
+
+
+    <!-- <script src="js/all.min.js"></script> -->
+    <script src="js/aos.js"></script>
+    <script src="js/script.js"></script> 
+    <script src="js/sweetalert.min.js"></script>
+    <script src="js/sweetalert2.all.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# Protect database credentials
+/asset/database.php
+
+# Ignore uploaded property images
+/uploads/*
+!/uploads/.gitkeep
+
+# Ignore temporary testing files
+/test-update.html
+
+# Protect environment configuration
+.env
+.env.*
+!.env.example
+
+# Ignore log files
+*.log
+
+# Ignore local editor settings
+.vscode/
+
+# Ignore operating system files
+Thumbs.db
+.DS_Store
+# Ignore old database export
+/asset/schema.sql
+
+# Ignore experimental and temporary backend files
+/execute/novaupdate.php
+/execute/receive.txt
+/execute/test.php
+/execute/update.sql

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOSTECH Real Estate</title>
+    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <!-- <link rel="stylesheet" href="css/all.min.css"> -->
+    <link rel="stylesheet" href="css/sweetalert.min.css">
+    <link rel="stylesheet" href="css/sweetalert2.min.css">
+</head>
+<body>
+
+
+   <header class="page-header">
+        <a href="index.html">
+            <img src="images/favicon.svg" alt="" class="logo">
+        </a>
+
+        <button id="navigationButton">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="navbar" id="navigation">
+            <a href="index.html" class="navlink">Home</a>
+            <a href="create.html" class="navlink">Create Listing</a>
+            <a href="search.html" class="navlink">Search</a>
+            <a href="result.html" class="navlink">Listings</a>
+            <div class="register">
+                <a href="login.html" class="navlink"><i class="fas fa-user"></i> Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!--EDIT MODAL -->
+        <div class="modal-overlay" id="editModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div id="head">
+                        <h3>Edit Property</h3>
+                        <p>Update your property information below.</p>
+                    </div>
+                    <button id="closeEditModal" type="button">X</button>
+                </div>
+                <hr>
+                <div class="modal-body">
+                    <form action="execute/update-property.php" id="editPropertyForm" method="post" enctype="multipart/form-data">
+                        <div class="row">
+                            <div>
+                                <img src="" alt="Current property Image" id="currentPropertyImage" width="150">
+                                <input type="hidden" name="id" id="editId">
+                                
+                            </div>
+                            <div>
+                                <label for="currentPropertyImage">Replace Image (Optional)</label>
+                                <input type="file" name="image" id="editImage" accept="image/jpeg, image/png, image/webp">
+                            </div>
+                           
+                        </div>
+                        <div>
+                            <label for="editTitle">Property Title</label>
+                            <input type="text" name="title" id="editTitle" required>
+                        </div>
+                        <div class="row">
+                            <div>
+                                <label for="editLocation">Location</label>
+                                <input type="text" id="editLocation" name="location" required>
+                                
+                            </div>
+                            <div>
+                                <label for="editPrice">Price</label>
+                                <input type="number" name="price" min="0.01" id="editPrice" step="0.01" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label for="editDescription">Description</label>
+                            <textarea name="description" id="editDescription" required></textarea>
+                        </div>
+
+                        <div class="modal-footer">
+                            <button type="submit" id="modalButton">Save Changes</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- DELETE MODAL -->
+        <div class="modal-overlay" id="deleteModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div id="head">
+                    </div>
+                    <button id="closeDeleteModal" type="button">x</button>
+                </div>
+                <div class="modal-body delete">
+                    <div class="delete-top">
+                        <i class="fas fa-trash"></i>
+                        <h3>Delete Property?</h3>
+                        <p>Are you sure you want to permanently delete this property?</p>
+                    
+                    </div>
+                    <form action="execute/delete-property.php" method="post" id="deletePropertyForm">
+                        <p class="text" id="deleteText"></p>
+                        <input type="number" id="idInput" name="id" hidden>
+                        <small>This action cannot be undone.</small>
+                        <div class="deleteFooter">
+
+                            <button id="declineDelete" type="button" class="modalButton no">No</button>
+                            <button id="deleteProperty" class="modalButton yes" type="submit">Yes</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+       <section class="result-section">
+            <div class="head">
+                <div>
+                    <h3>Search Result</h3>
+                    <p id="message">Result of properties found</p>
+                </div>
+                <div>
+                    <select name="sort" id="sort">
+                        <option value="">Sort by Newest first</option>
+                        <option value="All">All</option>
+                        <option value="Sold">Sold</option>
+                        <option value="Rent">Rent</option>
+                    </select>
+                </div>
+            </div>
+            <div class="result" id="propertyResults">
+                <div class="card">
+                    <img src="images/bungalow_1_main.jpg" alt="Bungalow Image">
+                    <div class="property-badge sale">Sale</div>
+                    <div class="details">
+                        <p class="title">Bungalow</p>
+                        <p class="location"><i class="fas fa-location"></i> Yaba, Lagos</p>
+                        <p class="price">&#8358; 40,000,000</p>
+                        <div class="options">
+                            <a href="#" class="button space">View Property <i class="fas fa-arrow-right"></i></a>
+                            <a href="#" class="button space">View Property <i class="fas fa-arrow-right"></i></a>
+                            <a href="#" class="button space">View Property <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                     
+                </div>
+                 <div class="card">
+                    <img src="images/detached_1_main.jpg" alt="Bungalow Image">
+                    <div class="property-badge rent">Rent</div>
+                    <div class="details">
+                        <p class="title">Detached</p>
+                        <p class="location"><i class="fas fa-location"></i> Agege, Lagos</p>
+                        <p class="price">&#8358; 50,000,000</p>
+                         <a href="#" class="button space">View Property <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                   
+                </div>
+            
+                
+                <div class="card">
+                    <img src="images/house1.jpg" alt="Bungalow Image">
+                    <div class="property-badge sold">Sold</div>
+                    <div class="details">
+                        <p class="title">Duplex</p>
+                        <p class="location"><i class="fas fa-location"></i> Ajah, Lagos</p>
+                        <p class="price">&#8358; 60,000,000</p>
+                         <a href="#" class="button space">View Property <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                   
+                </div>
+                <div class="card">
+                    <img src="images/bungalow_1_main.jpg" alt="Bungalow Image">
+                    <div class="property-badge sale">Sale</div>
+                    <div class="details">
+                        <p class="title">Bungalow</p>
+                        <p class="location"><i class="fas fa-location"></i> Yaba, Lagos</p>
+                        <p class="price">&#8358; 40,000,000</p>
+                        <a href="#" class="button space">View Property <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                     
+                </div>
+            </div>
+            
+               
+          
+       </section>
+
+       
+    </main>
+    
+    
+
+
+    <!-- <script src="js/all.min.js"></script> -->
+    <script src="js/aos.js"></script>
+    <script src="js/script.js" defer></script> 
+    <script src="js/result.js" defer></script>
+    <script src="js/sweetalert.min.js"></script>
+    <script src="js/sweetalert2.all.min.js"></script>
+     <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+        <i id="toastIcon" class="fas fa-check-circle"></i>
+
+        <div class="toast-content">
+            <strong id="toastTitle">Success!</strong>
+            <p id="toastMessage">Operation Completed Successfully.</p>
+        </div>
+
+        <button id="toastClose" type="button" aria-label="Close notification"> &times;</button>
+    </div>
+</body>
+</html>
