@@ -1,158 +1,87 @@
-# HOSTECH Properties
 
-A responsive, full-stack real estate web application for property discovery and listing management.
+# Hi, I'm Joshua Aina 👋
 
-Developed by **HOSTECH**.
+### Full-Stack Web Developer | HOSTECH
 
-## Project Overview
+I build responsive websites and database-driven web
+applications that help businesses establish their online
+presence and improve their operations.
 
-HOSTECH Properties is a database-driven real estate application designed to simplify property browsing and management through a responsive user interface and dynamic backend functionality.
+## About Me
 
-This project demonstrates practical full-stack web development skills, including frontend design, asynchronous communication, database integration, and CRUD operations.
+- Full-Stack Web Developer based in Lagos, Nigeria.
+- Higher National Diploma in Computer Science.
+- Focused on custom websites and PHP/MySQL applications.
+- Open to freelance projects and remote opportunities.
+- Committed to continuous learning and problem-solving.
 
-## Features
+## Technical Skills
 
-- Responsive website interface
+**Frontend**
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- Responsive Web Design
+
+**Backend**
+
+- PHP
+- MySQL
+- PDO
+- Database Integration
+- CRUD Operations
+
+**Development Tools**
+
+- Git and GitHub
+- Visual Studio Code
+- XAMPP
+- phpMyAdmin
+
+## Featured Projects
+
+### HOSTECH Properties
+
+A full-stack real estate portfolio application featuring:
+
+- Responsive user interface
 - Dynamic property listings
-- Property search interface
-- Property creation and image uploads
-- Property information updates
-- Property image replacement
-- Property deletion and image cleanup
-- Custom edit and delete confirmation modals
-- Asynchronous API requests
-- Duplicate submission prevention
-- Success and error notifications
-- Database operations using PHP PDO
+- Property search functionality
+- Create, Read, Update and Delete operations
+- Property image management
+- Asynchronous JavaScript requests
+- PHP and MySQL database integration
 
-## Technologies Used
+[View Repository](https://github.com/EDENHOSTECH/hostech-properties)
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Interactivity and DOM manipulation |
-| Fetch API | Asynchronous communication |
-| PHP | Backend development |
-| MySQL / MariaDB | Database management |
-| PDO | Database connectivity |
-| Font Awesome | Interface icons |
-| XAMPP | Local development environment |
+### Horizon View Properties
 
-## Project Structure
+A real estate website project involving frontend
+development, backend development, database integration
+and hosting.
 
-```text
-HOSTECH-Properties/
-├── asset/
-│   └── database.example.php
-├── css/
-├── database/
-│   └── schema.sql
-├── execute/
-├── images/
-├── js/
-├── screenshots/
-├── uploads/
-│   └── .gitkeep
-├── .gitignore
-├── create.html
-├── index.html
-├── result.html
-├── search.html
-└── README.md
-```
+## Professional Services
 
-## Installation and Setup
+- Business Website Development
+- Landing Page Development
+- Responsive Website Redesign
+- PHP and MySQL Development
+- Real Estate Website Development
+- Website Bug Fixing
+- Website Maintenance
 
-### Requirements
+## Currently Learning
 
-- PHP 8 or later
-- MySQL or MariaDB
-- Apache web server
-- XAMPP or an equivalent local development environment
+- Advanced JavaScript
+- Secure Backend Development
+- Software Architecture
+- Professional Development Practices
 
-### Installation
+## Let's Connect
 
-1. Download or clone this repository.
-2. Place the project folder inside the XAMPP `htdocs` directory.
-3. Start Apache and MySQL.
-4. Open phpMyAdmin.
-5. Create a database named `project_database`.
-6. Import `database/schema.sql` into the new database.
-7. Copy `asset/database.example.php` to `asset/database.php`.
-8. Update the database connection credentials.
-9. Ensure the `uploads` directory exists and is writable.
-10. Open the project through localhost.
+Available for freelance projects, remote opportunities
+and professional collaboration.
 
-For example, if the project folder is named `HOSTECH-Properties`:
-
-```text
-http://localhost/HOSTECH-Properties/
-```
-
-The database starts without property records. Use `create.html` to add demonstration properties.
-
-## Project Screenshots
-
-### Homepage
-
-![Homepage](screenshots/homepage.png)
-
-### Property Search
-
-![Property Search](screenshots/property-search.png)
-
-### Property Listings
-
-![Property Listings](screenshots/property-listings.png)
-
-### Add Property
-
-![Add Property](screenshots/add-property.png)
-
-### Edit Property
-
-![Edit Property](screenshots/edit-property.png)
-
-### Delete Confirmation
-
-![Delete Confirmation](screenshots/delete-property.png)
-
-### Mobile Responsiveness
-
-![Mobile Homepage](screenshots/mobile-homepage.png)
-
-
-## Skills Demonstrated
-
-- Full-stack web development
-- Responsive web design
-- Relational database management
-- CRUD implementation
-- Asynchronous JavaScript
-- File upload and management
-- Error handling and debugging
-- User interface development
-
-## Project Status
-
-Functional portfolio project developed and tested in a local environment.
-
-The project is intended for demonstration and educational purposes. Authentication, authorization, CSRF protection and additional production security measures are required before public deployment.
-
-## Future Improvements
-
-- Secure administrator authentication
-- Dedicated property management dashboard
-- Advanced property filtering
-- Property details page
-- Pagination
-- Production deployment
-
-## Developer
-
-**HOSTECH**
-
-Full-Stack Web Developer
-
-Focused on building responsive, functional and database-driven web applications.
+**HOSTECH — Building functional digital solutions.**
